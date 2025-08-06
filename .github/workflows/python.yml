@@ -1,0 +1,13 @@
+name: Python Setup
+
+on:
+  workflow_dispatch
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Setup Python
+        uses: actions/setup-python@v5.6.0
+        with:
+          node-version: 22
+      - run: python --version
